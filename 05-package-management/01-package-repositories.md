@@ -1,8 +1,4 @@
-# Packages and Repositories
-
-## Objectives and prerequisites
-
-Understand how a distribution supplies software, identify the tools available on your machine, and inspect installed packages. You need a terminal and basic familiarity with files and permissions. All commands in this lesson query information; some repository queries may access the network or refresh a user cache.
+# 📖 Packages and Repositories
 
 ## 1. What a package contains
 
