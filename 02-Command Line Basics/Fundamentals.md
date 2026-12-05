@@ -1,4 +1,4 @@
-# 01.1 — Linux fundamentals
+# Linux fundamentals
 
 ## Objectives and prerequisites
 
