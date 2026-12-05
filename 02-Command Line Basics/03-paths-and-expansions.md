@@ -148,5 +148,3 @@ These solutions rely on the `path_lab` variable from the setup. If you opened a 
 - [GNU Bash: double quotes](https://www.gnu.org/software/bash/manual/html_node/Double-Quotes.html)
 - [GNU Bash: shell expansions](https://www.gnu.org/software/bash/manual/html_node/Shell-Expansions.html)
 - [GNU Bash: filename expansion](https://www.gnu.org/software/bash/manual/html_node/Filename-Expansion.html)
-
-[Previous: The Shell, Commands, and Help](01-shell-and-help.md) | [Chapter index](README.md) | [Next: Redirection and Pipelines](03-redirection-and-pipelines.md)
