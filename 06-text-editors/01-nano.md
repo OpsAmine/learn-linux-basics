@@ -1,17 +1,4 @@
-# Editing with nano
-
-## Objectives and prerequisites
-
-Open a text file, make a controlled change, search within it, save, and exit. You need basic shell navigation and the `nano` editor. All practice files stay inside your home directory; no administrator access is needed.
-
-Check whether nano is installed:
-
-```bash
-command -v nano
-nano --version
-```
-
-If the command is unavailable, use the appropriate installation instructions in [Package Management](../05-package-management/README.md). Minimal server installations may omit it.
+# 📖 Editing with nano
 
 ## 1. Prepare a practice configuration
 
