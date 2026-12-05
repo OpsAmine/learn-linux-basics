@@ -1,4 +1,4 @@
-# Transforming and Summarizing Text
+# 📖 Transforming and Summarizing Text
 
 ## Objectives and prerequisites
 
