@@ -1,8 +1,8 @@
-# Sources and further reading
+# 🛈 Sources and further reading
 
 The course explanations, sample data, and exercises were written for this repository. The sources below support command semantics and provide deeper reference material. Each lesson also links to the manuals most relevant to its examples.
 
-## Use the installed documentation first
+## 🔗 Use the installed documentation first
 
 ```bash
 man ls
@@ -13,7 +13,7 @@ grep --help
 
 `man 5 passwd` documents the account database format, while `man 1 passwd` documents the password-changing command. Bash builtins such as `cd` are documented by `help` and the Bash manual. Minimal installations may need the manual-page packages installed.
 
-## Linux foundations and learning environments
+## 🔗 Linux foundations and learning environments
 
 | Source | Use in this course |
 | --- | --- |
@@ -26,7 +26,7 @@ grep --help
 | [Microsoft: Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install) | Linux setup on supported Windows systems |
 | [Microsoft: WSL development environment](https://learn.microsoft.com/en-us/windows/wsl/setup/environment) | WSL accounts, filesystem placement, and environment choices |
 
-## Shells, files, permissions, and archives
+## 🔗 Shells, files, permissions, and archives
 
 | Source | Use in this course |
 | --- | --- |
@@ -41,7 +41,7 @@ grep --help
 | [GNU Gzip manual](https://www.gnu.org/software/gzip/manual/gzip.html) | Compression and decompression |
 | [GNU Diffutils manual](https://www.gnu.org/software/diffutils/manual/html_node/index.html) | Comparing text and restored directory contents |
 
-## Accounts, privilege, and packages
+## 🔗 Accounts, privilege, and packages
 
 | Source | Use in this course |
 | --- | --- |
@@ -62,7 +62,7 @@ grep --help
 | [DNF5: check-upgrade](https://dnf5.readthedocs.io/en/latest/commands/check-upgrade.8.html) | Checking available updates and interpreting status `100` |
 | [RPM manual](https://rpm.org/docs/6.0.x/man/rpm.8) | RPM package queries and signature-related options |
 
-## Editing and data processing
+## 🔗 Editing and data processing
 
 | Source | Use in this course |
 | --- | --- |
@@ -77,7 +77,7 @@ grep --help
 
 The course's awk examples use simple features available in common awk implementations. The GNU Awk manual also documents extensions beyond those examples; check which implementation is installed before using an advanced feature.
 
-## Processes, services, logs, and storage
+## 🔗 Processes, services, logs, and storage
 
 | Source | Use in this course |
 | --- | --- |
@@ -93,7 +93,7 @@ The course's awk examples use simple features available in common awk implementa
 
 The man7 links in this table publish the corresponding upstream manual pages. The `crontab(5)` page describes a particular cron implementation; installed implementations and distribution defaults can differ.
 
-## Networking and remote access
+## 🔗 Networking and remote access
 
 | Source | Use in this course |
 | --- | --- |
@@ -110,7 +110,7 @@ The man7 links in this table publish the corresponding upstream manual pages. Th
 
 OpenBSD hosts the OpenSSH project's manuals. Your Linux distribution packages a particular portable OpenSSH version, so confirm the installed version's supported options and policy.
 
-## Repository maintenance
+## 🔗 Repository maintenance
 
 - [GitHub: Add locally hosted code](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github)
 - [GitHub: Add files to a repository](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
