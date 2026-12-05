@@ -1,8 +1,4 @@
-# Paths, Quoting, and Expansion
-
-**Prerequisites:** [The shell and help](02-shell-and-help.md). Use Bash and an ordinary account.
-
-**Objectives:** Navigate the filesystem, handle spaces correctly, and distinguish variables, wildcard patterns, and literal text.
+# 📖 Paths, Quoting, and Expansion
 
 ## 1. Prepare sample files
 
@@ -10,7 +6,7 @@ This setup creates a dedicated practice directory. It replaces only the three na
 
 ```bash
 path_lab="$HOME/linux-basics-lab/paths"
-mkdir -p -- "$path_lab/reports"
+mkdir -p "$path_lab/reports"
 printf 'First note\n' > "$path_lab/note-1.txt"
 printf 'Second note\n' > "$path_lab/note-2.txt"
 printf 'Monthly report\n' > "$path_lab/reports/monthly report.txt"
@@ -24,11 +20,11 @@ An **absolute path** starts at `/`, the filesystem root. A **relative path** sta
 
 ```bash
 pwd
-cd -- "$path_lab"
+cd "$path_lab"
 pwd
 ls -la
-ls -- reports
-ls -- "$path_lab/reports"
+ls reports
+ls "$path_lab/reports"
 ```
 
 The last two commands inspect the same directory after the `cd` succeeds. The absolute path still works after you move elsewhere.
@@ -43,7 +39,7 @@ The last two commands inspect the same directory after the `cd` succeeds. The ab
 | `-` with `cd` | The previous working directory, if recorded. |
 
 ```bash
-cd -- "$path_lab/reports"
+cd "$path_lab/reports"
 cd ..
 cd -
 cd
@@ -132,7 +128,7 @@ You do not need every Bash expansion immediately. Learn to identify which parts 
 
 ```bash
 printf '%s\n' "$path_lab"
-cat -- "$path_lab/reports/monthly report.txt"
+cat "$path_lab/reports/monthly report.txt"
 printf '%s\n' "$path_lab"/*.txt
 printf '%s\n' "$HOME"
 printf '%s\n' '$HOME'
