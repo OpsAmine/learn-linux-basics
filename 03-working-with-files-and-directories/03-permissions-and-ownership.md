@@ -1,8 +1,4 @@
-# Permissions and Ownership
-
-**Prerequisites:** [File operations](01-files-and-directories.md). Use your ordinary account. The optional ownership repair example explicitly requires `sudo`.
-
-**Objectives:** Read access modes, distinguish file and directory permissions, apply suitable modes, and understand ownership and creation defaults.
+# 📖 Permissions and Ownership
 
 ## 1. Prepare files you own
 
@@ -10,11 +6,11 @@ The setup replaces the two named sample files if they already exist.
 
 ```bash
 perm_lab="$HOME/linux-basics-lab/permissions"
-mkdir -p -- "$perm_lab"
+mkdir -p "$perm_lab"
 printf 'Internal practice report\n' > "$perm_lab/report.txt"
 printf '#!/usr/bin/env bash\nprintf "Hello from the lab\\n"\n' > "$perm_lab/hello.sh"
-ls -ld -- "$perm_lab"
-ls -l -- "$perm_lab/report.txt" "$perm_lab/hello.sh"
+ls -ld "$perm_lab"
+ls -l "$perm_lab/report.txt" "$perm_lab/hello.sh"
 ```
 
 The initial modes depend on your current creation mask, possible default ACLs, and the filesystem. Do not expect every system to display the same initial mode.
@@ -38,10 +34,10 @@ The basic owner, group, and other categories are not simply added together. The 
 As a file's owner, use `chmod` to set the required permissions:
 
 ```bash
-chmod u=rw,go=r -- "$perm_lab/report.txt"
-chmod u=rw,go= -- "$perm_lab/hello.sh"
-chmod u+x -- "$perm_lab/hello.sh"
-ls -l -- "$perm_lab/report.txt" "$perm_lab/hello.sh"
+chmod u=rw,go=r "$perm_lab/report.txt"
+chmod u=rw,go= "$perm_lab/hello.sh"
+chmod u+x "$perm_lab/hello.sh"
+ls -l "$perm_lab/report.txt" "$perm_lab/hello.sh"
 "$perm_lab/hello.sh"
 ```
 
@@ -63,8 +59,8 @@ Permission bits have values: read is `4`, write is `2`, and execute is `1`. Add 
 | `755` | Read/write/search | Read/search | Read/search | Publicly traversable directory. |
 
 ```bash
-chmod 600 -- "$perm_lab/report.txt"
-chmod 700 -- "$perm_lab"
+chmod 600 "$perm_lab/report.txt"
+chmod 700 "$perm_lab"
 stat -c '%a %U:%G %n' -- "$perm_lab" "$perm_lab/report.txt"
 ```
 
@@ -76,7 +72,7 @@ The GNU `stat` format prints numeric permissions, owner and group, and path. Avo
 id
 id -un
 id -gn
-chgrp "$(id -gn)" -- "$perm_lab/report.txt"
+chgrp "$(id -gn)" "$perm_lab/report.txt"
 ```
 
 `id` shows your user and group identities. The `chgrp` example sets the file's group to your primary group. An ordinary owner can usually change a file to a group they belong to. Changing its owner normally requires elevated privileges.
@@ -84,8 +80,8 @@ chgrp "$(id -gn)" -- "$perm_lab/report.txt"
 **Optional administrator example:** If this exact practice file was accidentally created as root, a permitted administrator can return it to the current learner:
 
 ```bash
-sudo chown "$(id -un):$(id -gn)" -- "$perm_lab/report.txt"
-ls -l -- "$perm_lab/report.txt"
+sudo chown "$(id -un):$(id -gn)" "$perm_lab/report.txt"
+ls -l "$perm_lab/report.txt"
 ```
 
 The command substitutions run in your shell before `sudo`, so the requested owner and group refer to your current account. Do not run this from a root shell expecting it to select another learner automatically. Do not apply it recursively to system paths.
@@ -100,8 +96,8 @@ umask
     umask 077
     if private_dir=$(mktemp -d "$perm_lab/private.XXXXXX"); then
         printf 'Private sample\n' > "$private_dir/note.txt"
-        ls -ld -- "$private_dir"
-        ls -l -- "$private_dir/note.txt"
+        ls -ld "$private_dir"
+        ls -l "$private_dir/note.txt"
     fi
 )
 ```
@@ -126,11 +122,11 @@ The subshell confines the changed mask to this example. The `if` block runs only
 <summary>Example solution</summary>
 
 ```bash
-chmod 640 -- "$perm_lab/report.txt"
-chmod 750 -- "$perm_lab"
-chmod a-x -- "$perm_lab/hello.sh"
-chmod u+x -- "$perm_lab/hello.sh"
-stat -c '%a %n' -- "$perm_lab" "$perm_lab/report.txt" "$perm_lab/hello.sh"
+chmod 640 "$perm_lab/report.txt"
+chmod 750 "$perm_lab"
+chmod a-x "$perm_lab/hello.sh"
+chmod u+x "$perm_lab/hello.sh"
+stat -c '%a %n' "$perm_lab" "$perm_lab/report.txt" "$perm_lab/hello.sh"
 ```
 
 The modes are `750`, `640`, and `700` after following this lesson in order. With ordinary `666` and `777` creation requests and no modifying default ACL, a mask of `027` produces a regular file with `640` and a directory with `750`.
