@@ -144,6 +144,3 @@ The distribution selects and packages a kernel alongside many other components, 
 - [Linux Foundation: Filesystem Hierarchy Standard 3.0](https://refspecs.linuxfoundation.org/FHS_3.0/index.html)
 - [GNU Bash: What is a shell?](https://www.gnu.org/software/bash/manual/html_node/What-is-a-shell_003f.html)
 
----
-
-[Previous: Chapter overview](README.md) · [Chapter index](README.md) · [Next: Lab setup](02-lab-setup.md)
