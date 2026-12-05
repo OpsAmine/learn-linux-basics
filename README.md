@@ -68,7 +68,7 @@ The course has **10 chapters**. Each chapter has its own index, and every lesson
 | [05. Package management](05-package-management/README.md) | Packages, repositories, APT, DNF, dpkg, RPM, update workflows | 2 |
 | [06. Text editors](06-text-editors/README.md) | Nano, Vim, editing, searching, substitutions, saving, exiting | 2 |
 | [07. Data processing](07-data-processing/README.md) | Reading logs, grep, sort, uniq, cut, tr, sed, awk | 2 |
-| [08. System administration](08-system-administration/README.md) | Processes, job control, resources, services, logs, storage, scheduling | 3 |
+| [08. Processes and Services](08-processes-and-services/README.md) | Processes, job control, resources, services, logs, storage, scheduling | 3 |
 | [09. Networking](09-networking/README.md) | Addresses, routes, DNS, ports, HTTP, SSH, SCP, SFTP, rsync | 2 |
 | [10. Best practices](10-best-practices/README.md) | Troubleshooting, configuration changes, verification | 1 |
 
