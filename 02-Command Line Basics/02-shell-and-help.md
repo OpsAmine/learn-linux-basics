@@ -132,5 +132,3 @@ printf 'Exit status: %s\n' "$?"
 - [GNU Bash: shell builtin commands](https://www.gnu.org/software/bash/manual/html_node/Shell-Builtin-Commands.html)
 - [GNU Bash: Bash builtins, including `help`, `history`, and `type`](https://www.gnu.org/software/bash/manual/html_node/Bash-Builtins.html)
 - [GNU Coreutils manual](https://www.gnu.org/software/coreutils/manual/coreutils.html)
-
-[Previous: Chapter introduction](README.md) | [Chapter index](README.md) | [Next: Paths, Quoting, and Expansion](02-paths-and-expansion.md)
