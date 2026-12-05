@@ -1,4 +1,4 @@
-# The Shell, Commands, and Help
+# 02.1 The Shell, Commands, and Help
 
 **Prerequisites:** A Linux terminal and an ordinary user account. The examples use Bash.
 
@@ -133,4 +133,4 @@ printf 'Exit status: %s\n' "$?"
 - [GNU Bash: Bash builtins, including `help`, `history`, and `type`](https://www.gnu.org/software/bash/manual/html_node/Bash-Builtins.html)
 - [GNU Coreutils manual](https://www.gnu.org/software/coreutils/manual/coreutils.html)
 
-[Previous: Chapter introduction](README.md) | [Chapter index](README.md) | [Next: Paths, Quoting, and Expansion](02-paths-and-expansion.md
+[Previous: Chapter introduction](README.md) | [Chapter index](README.md) | [Next: Paths, Quoting, and Expansion](02-paths-and-expansion.md)
