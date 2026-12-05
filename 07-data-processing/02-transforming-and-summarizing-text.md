@@ -1,11 +1,5 @@
 # 📖 Transforming and Summarizing Text
 
-## Objectives and prerequisites
-
-You will extract fields, count repeated values, replace text, and calculate a simple total. Complete [Viewing and searching text](01-viewing-and-searching-text.md) first. The examples use normal-user files and do not require administrator access.
-
-A useful habit is to build a pipeline one command at a time. Inspect each stage before adding another pipe. A pipeline can complete successfully and still produce the wrong answer if you misunderstand the input format.
-
 ## 1. Create a predictable dataset
 
 This setup creates or replaces the exercise file:
