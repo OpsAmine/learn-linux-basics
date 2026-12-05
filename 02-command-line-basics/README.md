@@ -6,7 +6,7 @@ The terminal is a practical interface for working with files, inspecting a syste
 
 | Order | Lesson | What you will learn |
 | --- | --- | --- |
-| 02.1 | [Linux Fundamentals](01-shell-and-help.md) | Understand and learn the fundamentals of Linux |
-| 02.2 | [The shell, commands, and help](01-shell-and-help.md) | Recognize command structure, discover commands, read help, and inspect exit status. |
-| 02.3 | [Paths, quoting, and expansion](02-paths-and-expansion.md) | Navigate directories and use variables, spaces, and wildcard patterns correctly. |
-| 02.4 | [Redirection and pipelines](03-redirection-and-pipelines.md) | Connect commands, save output, separate errors, and check pipeline results. |
+| 02.1 | [Linux Fundamentals](01-linux-fundamentals.md) | Understand and learn the fundamentals of Linux |
+| 02.2 | [The shell, commands, and help](02-shell-and-help.md) | Recognize command structure, discover commands, read help, and inspect exit status. |
+| 02.3 | [Paths, quoting, and expansion](03-paths-and-expansion.md) | Navigate directories and use variables, spaces, and wildcard patterns correctly. |
+| 02.4 | [Redirection and pipelines](04-redirection-and-pipelines.md) | Connect commands, save output, separate errors, and check pipeline results. |
