@@ -1,8 +1,4 @@
-# Troubleshooting and maintenance
-
-## Objectives and prerequisites
-
-Investigate failures in a repeatable order, keep useful evidence, protect configuration, and verify recovery. Complete the file, administration, and networking lessons first. Most commands here inspect information or operate on your own sample files.
+# ⚙️ Troubleshooting and maintenance
 
 ## 1. Follow a small troubleshooting loop
 
@@ -62,7 +58,7 @@ Practice with a file you own:
 ```bash
 cd "$HOME/linux-basics-lab/troubleshooting"
 printf 'log_level=info\n' > app.conf
-cp -i -- app.conf app.conf.before
+cp -i app.conf app.conf.before
 printf 'log_level=debug\n' > app.conf
 diff -u app.conf.before app.conf
 ```
