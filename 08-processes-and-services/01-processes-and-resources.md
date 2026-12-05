@@ -1,8 +1,4 @@
-# Processes and Resources
-
-## Objectives and prerequisites
-
-You will identify running programs, inspect CPU and memory information, and control a process that you started yourself. You need basic terminal skills. The examples require Bash and the common `procps`/`procps-ng` tools, usually installed on full Linux distributions. No administrator access is needed for the lab.
+# 📖 Processes and Resources
 
 ## 1. Understand processes and PIDs
 
