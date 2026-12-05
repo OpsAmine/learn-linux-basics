@@ -57,12 +57,12 @@ By completing the course and exercises, you should be able to:
 
 ## Course chapters
 
-The course has **10 chapters and 23 lessons**. Each chapter has its own index, and every lesson links to the surrounding material.
+The course has **10 chapters**. Each chapter has its own index, and every lesson links to the surrounding material.
 
 | Chapter | Main topics | Lessons |
 | --- | --- | ---: |
-| [01. Introduction to Linux](01-introduction-to-linux/README.md) | Kernel and distributions, users, filesystem layout, lab setup, WSL | 2 |
-| [02. Getting started with the terminal](02-getting-started-with-the-terminal/README.md) | Bash, help, paths, quoting, variables, wildcards, streams, pipes | 3 |
+| [01. Introduction to Linux](01-introduction-to-linux/README.md) | Kernel and distributions, users, filesystem layout, lab setup, WSL | 1 |
+| [02. Command Line Basics](02-command-line-basics/README.md) | Bash, help, paths, quoting, variables, wildcards, streams, pipes | 4 |
 | [03. Working with files and directories](03-working-with-files-and-directories/README.md) | Files, searching, links, archives, ownership, permissions, umask | 3 |
 | [04. User and group management](04-user-and-group-management/README.md) | Identity, account records, users, groups, sudo, least privilege | 2 |
 | [05. Package management](05-package-management/README.md) | Packages, repositories, APT, DNF, dpkg, RPM, update workflows | 2 |
@@ -70,9 +70,7 @@ The course has **10 chapters and 23 lessons**. Each chapter has its own index, a
 | [07. Data processing](07-data-processing/README.md) | Reading logs, grep, sort, uniq, cut, tr, sed, awk | 2 |
 | [08. System administration](08-system-administration/README.md) | Processes, job control, resources, services, logs, storage, scheduling | 3 |
 | [09. Networking](09-networking/README.md) | Addresses, routes, DNS, ports, HTTP, SSH, SCP, SFTP, rsync | 2 |
-| [10. Best practices](10-best-practices/README.md) | Bash scripts, troubleshooting, configuration changes, backup verification | 2 |
-
-Afterward, complete the [final lab](labs/01-capstone.md) to inspect fictional application data, produce a report, apply permissions, and verify an archive through restoration.
+| [10. Best practices](10-best-practices/README.md) | Troubleshooting, configuration changes, verification | 1 |
 
 ## Prerequisites and compatibility
 
