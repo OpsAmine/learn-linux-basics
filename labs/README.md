@@ -8,7 +8,7 @@ The exercises at the end of each lesson practice a small skill immediately after
 | --- | --- | --- |
 | [Final practical lab](test-skills.md) | After chapters 01–10, or after files, text processing, and scripting | Ordinary user only |
 | [Account administration practice](../04-user-and-group-management/01-identity-and-accounts.md) | After chapter 04 | Optional; sudo in a disposable VM |
-| [Service inspection and practice](../08-system-administration/02-services-and-logs.md) | After chapter 08 | Inspection first; some operations need sudo and systemd |
+| [Service inspection and practice](../08-processes-and-services/02-services-and-logs.md) | After chapter 08 | Inspection first; some operations need sudo and systemd |
 | [SSH and transfer practice](../09-networking/02-ssh-and-transfers.md) | After chapter 09 | An authorized remote lab account |
 
 The final lab does not require a network connection, a running service, or administrator permissions. A helper creates fictional application logs, an inventory, and a configuration file in a new directory. It refuses an existing destination so you can preserve completed work.
