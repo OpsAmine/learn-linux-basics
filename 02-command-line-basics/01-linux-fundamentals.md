@@ -1,10 +1,4 @@
-# Linux fundamentals
-
-## Objectives and prerequisites
-
-After this lesson, you can explain the parts of a Linux system, identify the system in front of you, and recognize the main filesystem directories. No previous command-line experience is required. If you do not have Linux available yet, read the concepts and complete [the setup lesson](02-lab-setup.md) before running the examples.
-
-All commands in this lesson inspect information. They do not require `sudo`.
+# 📖 Linux fundamentals
 
 ## 1. Understand the main components
 
