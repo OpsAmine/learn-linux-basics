@@ -1,8 +1,4 @@
-# Redirection and Pipelines
-
-**Prerequisites:** [Paths and quoting](03-paths-and-expansion.md). The examples use Bash without `sudo`.
-
-**Objectives:** Redirect input and output, separate error messages, combine tools, and understand pipeline exit status.
+# 📖 Redirection and Pipelines
 
 ## 1. Prepare sample data
 
@@ -10,7 +6,7 @@ This setup replaces the named example log if it already exists.
 
 ```bash
 stream_lab="$HOME/linux-basics-lab/streams"
-mkdir -p -- "$stream_lab"
+mkdir -p "$stream_lab"
 printf 'info ready\nwarning disk\ninfo done\n' > "$stream_lab/events.log"
 ```
 
@@ -39,7 +35,7 @@ wc -l < "$stream_lab/events.log"
 ```bash
 printf 'First entry\n' > "$stream_lab/report.txt"
 printf 'Second entry\n' >> "$stream_lab/report.txt"
-cat -- "$stream_lab/report.txt"
+cat "$stream_lab/report.txt"
 ```
 
 `>` creates a file or replaces its existing contents. `>>` creates a file or appends to it. The output now contains both entries.
@@ -49,8 +45,8 @@ The shell opens a redirection destination before running the command. Writing a 
 Redirect only errors with `2>`:
 
 ```bash
-cat -- "$stream_lab/missing-example.txt" 2> "$stream_lab/errors.log"
-cat -- "$stream_lab/errors.log"
+cat "$stream_lab/missing-example.txt" 2> "$stream_lab/errors.log"
+cat "$stream_lab/errors.log"
 ```
 
 The first command deliberately fails because the named sample does not exist. Its diagnostic is saved; its nonzero exit status is still a failure status. Use `2>>` to append diagnostics instead.
@@ -58,8 +54,8 @@ The first command deliberately fails because the named sample does not exist. It
 ## 4. Combine streams in the correct order
 
 ```bash
-ls -- "$stream_lab/events.log" "$stream_lab/missing-example.txt" > "$stream_lab/combined.log" 2>&1
-cat -- "$stream_lab/combined.log"
+ls "$stream_lab/events.log" "$stream_lab/missing-example.txt" > "$stream_lab/combined.log" 2>&1
+cat "$stream_lab/combined.log"
 ```
 
 This intentionally produces a normal result and an error. First, stdout goes to `combined.log`; then `2>&1` makes stderr use stdout's current destination.
@@ -119,7 +115,7 @@ This prints `1` and `0`. Another command would replace that array.
 For sequential work, `&&` runs the next command only if the previous command succeeded. `||` runs the next command only if the previous command returned a nonzero status. For example:
 
 ```bash
-mkdir -p -- "$stream_lab/checks" && printf 'Directory is ready\n'
+mkdir -p "$stream_lab/checks" && printf 'Directory is ready\n'
 ```
 
 This prints the message only when directory creation succeeds. Unlike `|`, these operators control execution; they do not pass output as input.
@@ -146,7 +142,7 @@ grep '^info ' "$stream_lab/events.log" > "$stream_lab/info.log"
 wc -l < "$stream_lab/info.log"
 printf 'info verified\n' >> "$stream_lab/info.log"
 wc -l < "$stream_lab/info.log"
-cat -- "$stream_lab/info.log" | tee "$stream_lab/info-copy.log"
+cat "$stream_lab/info.log" | tee "$stream_lab/info-copy.log"
 ```
 
 The counts are `2`, then `3`. `tee "$stream_lab/info-copy.log" < "$stream_lab/info.log"` would also work without an extra `cat` process.
