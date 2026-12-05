@@ -22,7 +22,7 @@ mkdir -p "$HOME/linux-basics-lab/editors"
 vim_lab=$(mktemp -d "$HOME/linux-basics-lab/editors/vim.XXXXXX")
 printf '%s\n' "$vim_lab"
 printf '%s\n' 'service_name=training-app' 'port=8080' 'log_level=info' > "$vim_lab/service.conf"
-cp -- "$vim_lab/service.conf" "$vim_lab/service.conf.before"
+cp "$vim_lab/service.conf" "$vim_lab/service.conf.before"
 vim "$vim_lab/service.conf"
 ```
 
