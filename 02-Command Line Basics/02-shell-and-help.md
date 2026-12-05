@@ -1,4 +1,4 @@
-# 02.1 The Shell, Commands, and Help
+# The Shell, Commands, and Help
 
 **Prerequisites:** A Linux terminal and an ordinary user account. The examples use Bash.
 
