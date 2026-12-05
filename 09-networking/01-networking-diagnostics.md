@@ -1,4 +1,4 @@
-# 📚 Network Diagnostics
+# 📖 Network Diagnostics
 
 ## 1. Identify interfaces and addresses
 
