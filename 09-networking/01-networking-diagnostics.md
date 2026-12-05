@@ -7,6 +7,12 @@ ip -brief link
 ip -brief address
 ```
 
+For shorter command :
+
+```bash
+ip a
+```
+
 An interface can be a physical network adapter, a virtual adapter, or loopback (`lo`). An IP address identifies an interface within an IP network. A prefix such as `/24` expresses the network-prefix length; it is not a port number.
 
 Interface names vary, such as `enp0s3`, `ens18`, or `eth0`. Do not assume a machine has `eth0`. An interface showing `UP` is a useful observation, but it does not alone prove that a remote service is reachable.
