@@ -1,10 +1,4 @@
-# Services and Logs
-
-## Objectives and prerequisites
-
-You will inspect a service, understand its startup settings, and find related logs. Complete [Processes and resources](01-processes-and-resources.md) first. This lesson applies to systems with **systemd as their system manager**. Some containers, distributions, and WSL configurations use a different arrangement.
-
-Most inspection commands work as a normal user, although journal access may be restricted. Commands that change system services are marked as optional administrator examples for a disposable VM.
+# 📖 Services and Logs
 
 ## 1. Check the environment
 
