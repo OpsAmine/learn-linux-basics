@@ -1,4 +1,4 @@
-# Editing with Vim
+# 📖 Editing with Vim
 
 ## Objectives and prerequisites
 
