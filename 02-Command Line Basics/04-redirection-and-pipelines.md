@@ -1,4 +1,4 @@
-# 02.3 Redirection and Pipelines
+# Redirection and Pipelines
 
 **Prerequisites:** [Paths and quoting](03-paths-and-expansion.md). The examples use Bash without `sudo`.
 
