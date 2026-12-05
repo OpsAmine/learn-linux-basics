@@ -86,9 +86,7 @@ You need a Linux terminal and a normal user account. A disposable Linux VM gives
 | Administrator access | Used only where stated. Ordinary file and text exercises do not need sudo. |
 | Remote access | SSH exercises require an authorized lab host and account; example addresses are placeholders. |
 
-The lessons distinguish stable command concepts from distribution-specific details. Check the installed command's `--help` or manual when a flag, package, unit name, or default differs. This is a GNU/Linux course; a familiar command name on another operating system may have a different implementation.
-
-See [lab setup](01-introduction-to-linux/02-lab-setup.md) for environment choices and first-run checks. Internet access is needed for package downloads and external network exercises, but the file and text labs work offline once their tools are installed.
+The lessons distinguish stable command concepts from distribution-specific details. Check the installed command's `--help` or manual when a flag, package, unit name, or default differs.
 
 ## Start in five minutes
 
