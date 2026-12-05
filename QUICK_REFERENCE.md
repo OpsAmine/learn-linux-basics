@@ -12,7 +12,7 @@ A task-oriented companion to the chapters. Read the linked lesson before changin
 
 ## 01. Identify your Linux environment
 
-[Fundamentals](01-introduction-to-linux/01-linux-fundamentals.md) · [Lab setup](01-introduction-to-linux/02-lab-setup.md)
+[Fundamentals](01-introduction-to-linux/01-linux-fundamentals.md) 
 
 | Task | Command | Read the result |
 | --- | --- | --- |
