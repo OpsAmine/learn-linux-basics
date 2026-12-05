@@ -1,8 +1,4 @@
-# Groups and sudo
-
-## Objectives and prerequisites
-
-Understand group membership and the boundary between an ordinary shell and an administrative command. Complete [Identity and Accounts](01-identity-and-accounts.md) first. Read-only examples use your current account; the optional group lab requires the dedicated account created in that lesson.
+# 📖 Groups and sudo
 
 ## 1. Primary and supplementary groups
 
