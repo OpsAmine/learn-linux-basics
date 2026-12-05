@@ -38,59 +38,59 @@ bash scripts/create-lab.sh "$lab_dir" &&
 
 Keep using the same terminal. If you open a new one, set `repo_dir` to the full location of your repository and `lab_dir` to your actual lab directory again.
 
-## 📝 Task 1 — Understand the working directory
+## 📝 Task 1. Understand the working directory
 
 Display your username, current path, and the files beneath this lab. Find all regular `.log` files under `logs` without searching the rest of the machine.
 
-**🚀 Success criteria:** you are an ordinary user, the working directory is the new lab, and the log search prints `logs/app.log`.
+**Success criteria:** you are an ordinary user, the working directory is the new lab, and the log search prints `logs/app.log`.
 
-## 📝 Task 2 — Inspect the input
+## 📝 Task 2. Inspect the input
 
 Read the configuration and inventory. Count the log lines. Show only ERROR records with their line numbers. Produce counts by severity using a pipeline.
 
-**🚀 Success criteria:** six log records; ERROR entries on lines 3 and 5; two records of each severity.
+**Success criteria:** six log records; ERROR entries on lines 3 and 5; two records of each severity.
 
-## 📝 Task 3 — Work with structured text
+## 📝 Task 3. Work with structured text
 
 Print only the hostnames whose inventory environment is `production`, excluding the header. This CSV deliberately contains no quoted fields, embedded commas, or embedded newlines, so the simple field splitting taught in chapter 07 is sufficient.
 
-**🚀 Success criteria:** `lab-web-01` and `lab-db-01` are returned. These are dataset labels, not machines to connect to.
+**Success criteria:** `lab-web-01` and `lab-db-01` are returned. These are dataset labels, not machines to connect to.
 
-## 📝 Task 4 — Protect the configuration
+## 📝 Task 4. Protect the configuration
 
 Give only the owner read and write access to `config/app.conf`. Give only the owner read, write, and traversal access to the `config` directory. Inspect the result using symbolic and numeric output.
 
-**🚀 Success criteria:** the file has mode `600`, the directory has mode `700`, and your own user can still read the configuration.
+**Success criteria:** the file has mode `600`, the directory has mode `700`, and your own user can still read the configuration.
 
-## 📝 Task 5 — Change and compare a setting
+## 📝 Task 5. Change and compare a setting
 
 Create a backup copy of `config/app.conf`. Change `log_level=info` to `log_level=debug` without changing the other settings. Show a unified diff between the earlier and current files.
 
-**🚀 Success criteria:** the diff shows one changed line. Remember that `diff` returns `1` when it finds differences.
+**Success criteria:** the diff shows one changed line. Remember that `diff` returns `1` when it finds differences.
 
-## 📝 Task 6 — Produce a reusable report
+## 📝 Task 6. Produce a reusable report
 
 Create a `reports` directory. Run the included summary script against `logs/app.log`, writing its output to `reports/summary.txt`. Read the report and verify its content.
 
-**🚀 Success criteria:** the report shows six records, two warnings, and two errors. The script returns `0`.
+**Success criteria:** the report shows six records, two warnings, and two errors. The script returns `0`.
 
-## 📝 Task 7 — Create an archive and checksum
+## 📝 Task 7. Create an archive and checksum
 
 Create a `backups` directory. Archive `logs`, `data`, `config`, and `reports` into a compressed tar file under `backups`. Create and verify a SHA-256 checksum manifest. List the archive's members before extracting.
 
-**🚀 Success criteria:** the checksum verification reports `OK`, and the archive contains the intended directories. Keeping `backups` outside the archived selection avoids including the archive inside itself.
+**Success criteria:** the checksum verification reports `OK`, and the archive contains the intended directories. Keeping `backups` outside the archived selection avoids including the archive inside itself.
 
-## 📝 Task 8 — Prove that restoration works
+## 📝 Task 8. Prove that restoration works
 
 Create a separate `restored` directory, extract the archive into it, and compare each restored directory with its source. Check the configuration file's permissions too.
 
-**🚀 Success criteria:** all four content comparisons return `0`. The restored private configuration is still readable by you and not made broadly accessible. This verifies the sample files; it is not a test of every possible metadata or database recovery requirement.
+**Success criteria:** all four content comparisons return `0`. The restored private configuration is still readable by you and not made broadly accessible. This verifies the sample files; it is not a test of every possible metadata or database recovery requirement.
 
-## 📝 Task 9 — Diagnose an expected negative result
+## Task 9. Diagnose an expected negative result
 
 Search the log for a literal event text that is not present, capture the command's exit status immediately, and explain the result. Then use the summary script with a nonexistent filename and compare that failure with the previous result.
 
-**🚀 Success criteria:** you distinguish “no grep match” from a script input error and from a shell syntax error.
+**Success criteria:** you distinguish “no grep match” from a script input error and from a shell syntax error.
 
 ## 💡 Solution
 
