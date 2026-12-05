@@ -61,7 +61,7 @@ The course has **10 chapters**. Each chapter has its own index, and every lesson
 
 | Chapter | Main topics | Lessons |
 | --- | --- | ---: |
-| [01. Introduction to Linux](01-introduction-to-linux/README.md) | Kernel and distributions, users, filesystem layout, lab setup, WSL | 1 |
+| [01. Introduction to Linux](01-introduction-to-linux/README.md) | Overview of Linux | 1 |
 | [02. Command Line Basics](02-command-line-basics/README.md) | Bash, help, paths, quoting, variables, wildcards, streams, pipes | 4 |
 | [03. Working with files and directories](03-working-with-files-and-directories/README.md) | Files, searching, links, archives, ownership, permissions, umask | 3 |
 | [04. User and group management](04-user-and-group-management/README.md) | Identity, account records, users, groups, sudo, least privilege | 2 |
