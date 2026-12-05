@@ -1,8 +1,4 @@
-# Viewing and Searching Text
-
-## Objectives and prerequisites
-
-You will inspect text files, find relevant records, and distinguish a successful search from an error. You need basic paths and redirection from [Chapter 02](../02-getting-started-with-the-terminal/README.md). All exercises run as your normal user.
+# 📖 Viewing and Searching Text
 
 ## 1. Create a small practice log
 
