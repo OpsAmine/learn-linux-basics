@@ -1,8 +1,4 @@
-# Identity and Accounts
-
-## Objectives and prerequisites
-
-Learn to identify the account running a command, interpret an account record, and understand the effect of common account-management commands. You need a Bash terminal and the permissions concepts from Chapter 03. Most of this lesson is read-only; the optional account lab changes a disposable VM.
+# 📖 Identity and Accounts
 
 ## 1. Understand the identity model
 
@@ -63,7 +59,7 @@ Check your home without assuming it is `/home/username`:
 
 ```bash
 printf 'Home directory: %s\n' "$HOME"
-ls -ld -- "$HOME"
+ls -ld "$HOME"
 ```
 
 ## 4. Optional disposable VM lab — requires sudo
