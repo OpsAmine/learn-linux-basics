@@ -1,8 +1,4 @@
-# Storage and Scheduling
-
-## Objectives and prerequisites
-
-You will inspect filesystems and disk usage, read a cron schedule, and list systemd timers. You need basic file and shell knowledge. Storage inspection is read-only. The optional cron exercise changes only your own user crontab; it needs a working cron installation and permission to use it.
+# 📖 Storage and Scheduling
 
 ## 1. Separate disks, filesystems, and directories
 
