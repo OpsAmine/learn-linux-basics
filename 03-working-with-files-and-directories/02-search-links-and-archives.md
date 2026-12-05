@@ -1,8 +1,4 @@
-# Search, Links, and Archives
-
-**Prerequisites:** [File operations](01-files-and-directories.md), quoted paths, and output redirection. Use Bash and GNU tools as an ordinary user.
-
-**Objectives:** Find paths by criteria, distinguish hard and symbolic links, and restore a verified archive into a separate directory.
+# 📖 Search, Links, and Archives
 
 ## 1. Prepare sample files
 
