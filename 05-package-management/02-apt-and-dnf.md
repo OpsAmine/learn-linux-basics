@@ -1,10 +1,4 @@
-# APT and DNF
-
-## Objectives and prerequisites
-
-Search for packages, understand update operations, and review installation or removal plans. Complete [Packages and Repositories](01-packages-and-repositories.md). Follow **only the section for your distribution**. Administrative examples change your system and belong in a disposable VM.
-
-The example utility is `tree`, which displays directory contents hierarchically. If it is already installed, inspect it and skip the installation/removal exercise. Repository access, package availability, and sudo permissions depend on your environment.
+# 📖 APT and DNF
 
 ## 1. Debian and Ubuntu: APT
 
