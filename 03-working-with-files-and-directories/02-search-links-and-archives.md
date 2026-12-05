@@ -6,7 +6,7 @@ This setup replaces the named sample text files if they already exist. Perform t
 
 ```bash
 search_lab="$HOME/linux-basics-lab/search-archives"
-mkdir -p -- "$search_lab/docs" "$search_lab/logs"
+mkdir -p "$search_lab/docs" "$search_lab/logs"
 printf 'Remember to verify backups.\n' > "$search_lab/docs/notes.txt"
 printf 'Practice application started.\n' > "$search_lab/logs/application.log"
 printf 'Shared file contents\n' > "$search_lab/original.txt"
@@ -50,10 +50,10 @@ A hard link is another name for the same underlying file. On a normal Linux file
 A symbolic link is a separate object containing a target path. It can point to another filesystem or to a directory. It becomes broken when that target path no longer resolves.
 
 ```bash
-ln -- "$search_lab/original.txt" "$search_lab/hard-link.txt"
-ln -s -- original.txt "$search_lab/soft-link.txt"
-ls -li -- "$search_lab/original.txt" "$search_lab/hard-link.txt" "$search_lab/soft-link.txt"
-readlink -- "$search_lab/soft-link.txt"
+ln "$search_lab/original.txt" "$search_lab/hard-link.txt"
+ln -s original.txt "$search_lab/soft-link.txt"
+ls -li "$search_lab/original.txt" "$search_lab/hard-link.txt" "$search_lab/soft-link.txt"
+readlink "$search_lab/soft-link.txt"
 ```
 
 The original and hard link have the same inode number. The symbolic link shows a target of `original.txt`. A relative symbolic-link target is interpreted relative to the directory containing the link, not your current working directory.
@@ -61,9 +61,9 @@ The original and hard link have the same inode number. The symbolic link shows a
 Observe what happens when the original name changes:
 
 ```bash
-mv -i -- "$search_lab/original.txt" "$search_lab/renamed.txt"
-cat -- "$search_lab/hard-link.txt"
-ls -l -- "$search_lab/soft-link.txt"
+mv -i "$search_lab/original.txt" "$search_lab/renamed.txt"
+cat "$search_lab/hard-link.txt"
+ls -l "$search_lab/soft-link.txt"
 ```
 
 The hard link still reads the contents. The symbolic link still points to the now-missing `original.txt`. Its own entry continues to exist even though opening its target would fail.
@@ -97,7 +97,7 @@ Create a new empty restore directory each time:
 ```bash
 restore_dir=$(mktemp -d "$search_lab/restore.XXXXXX") &&
     tar -xzf "$search_lab/docs.tar.gz" -C "$restore_dir" &&
-    diff -r -- "$search_lab/docs" "$restore_dir/docs"
+    diff -r "$search_lab/docs" "$restore_dir/docs"
 ```
 
 `mktemp -d` replaces the `X` characters with a unique suffix and creates the directory. `&&` proceeds only after the previous command succeeds, so a failed directory creation does not trigger extraction. `diff -r` compares the two trees' contents; no output with status `0` indicates no differences found. This simple comparison does not audit every filesystem attribute.
@@ -109,8 +109,8 @@ Creating an archive is only half the task. A restore check demonstrates that the
 To compress one file while retaining the original, use gzip's stdout option:
 
 ```bash
-gzip -c -- "$search_lab/docs/notes.txt" > "$search_lab/notes.txt.gz"
-gzip -dc -- "$search_lab/notes.txt.gz"
+gzip -c "$search_lab/docs/notes.txt" > "$search_lab/notes.txt.gz"
+gzip -dc "$search_lab/notes.txt.gz"
 ```
 
 `-c` writes to stdout; `-d` decompresses. Without `-c` or a keep option, normal gzip file processing can replace the input file with its compressed counterpart.
@@ -141,7 +141,7 @@ tar -czf "$search_lab/logs.tar.gz" -C "$search_lab" logs
 tar -tzf "$search_lab/logs.tar.gz"
 logs_restore=$(mktemp -d "$search_lab/logs-restore.XXXXXX") &&
     tar -xzf "$search_lab/logs.tar.gz" -C "$logs_restore" &&
-    diff -r -- "$search_lab/logs" "$logs_restore/logs"
+    diff -r "$search_lab/logs" "$logs_restore/logs"
 ```
 
 Stop if directory creation fails. A successful final comparison prints no differences.
