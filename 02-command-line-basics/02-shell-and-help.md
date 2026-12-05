@@ -1,8 +1,4 @@
-# The Shell, Commands, and Help
-
-**Prerequisites:** A Linux terminal and an ordinary user account. The examples use Bash.
-
-**Objectives:** Understand command structure, identify the command that will run, find documentation, and interpret an exit status.
+# 📖 The Shell, Commands, and Help
 
 ## 1. Distinguish the terminal from the shell
 
