@@ -1,8 +1,4 @@
-# Files and Directories
-
-**Prerequisites:** Bash, an ordinary account, and [paths and quoting](../02-getting-started-with-the-terminal/02-paths-and-expansion.md).
-
-**Objectives:** Inspect files, create a directory tree, copy and move data, and remove only the intended practice files.
+# 📖 Files and Directories
 
 ## 1. Prepare a workspace
 
