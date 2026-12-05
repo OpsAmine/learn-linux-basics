@@ -57,7 +57,7 @@ Spaces separate arguments unless quoting prevents it. Single quotes preserve lit
 course_topic='Linux basics'
 printf '%s\n' "$course_topic"
 printf '%s\n' '$course_topic'
-cat -- "$path_lab/reports/monthly report.txt"
+cat "$path_lab/reports/monthly report.txt"
 ```
 
 The first `printf` prints `Linux basics`; the second prints the literal characters `$course_topic`. The `cat` command receives one path even though the filename contains a space.
