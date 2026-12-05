@@ -1,10 +1,4 @@
-# SSH and File Transfers
-
-## Objectives and prerequisites
-
-You will connect securely to an authorized host, understand SSH keys, and copy practice files. Complete [Network diagnostics](01-network-diagnostics.md) and the permissions lesson first. Remote examples require an OpenSSH client, a reachable SSH server, and an account on that server. The server may be a second training VM.
-
-**Replace `learner` and `server.example.test` with your own authorized account and hostname.** These are placeholders, not a reachable training service. Do not put angle-bracket placeholders directly into shell commands: Bash can interpret them as redirection.
+# 📖 SSH and File Transfers
 
 ## 1. Connect with SSH and verify the host
 
