@@ -1,10 +1,4 @@
-# Network Diagnostics
-
-## Objectives and prerequisites
-
-You will inspect addresses, routes, name resolution, and listening ports, then test an HTTP service. You need terminal basics. The main tools are `ip` and `ss` from iproute2, `ping` from iputils, `getent`, and optional `curl`. Minimal systems may need packages from their configured repositories.
-
-All diagnostic examples leave network configuration unchanged. Internet examples require an available connection; the loopback lab works locally with Python 3 and `curl` installed.
+# 📚 Network Diagnostics
 
 ## 1. Identify interfaces and addresses
 
